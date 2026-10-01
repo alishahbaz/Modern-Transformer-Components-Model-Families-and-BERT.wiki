@@ -1,0 +1,10 @@
+## Lecture 2
+* [1. Recap: Transformers](01-Recap-Transformers.md)
+* [2. Position Embeddings](02-Position-Embeddings.md)
+* [3. Layer Normalization](03-Layer-Normalization.md)
+* [4. Sparse Attention](04-Sparse-Attention.md)
+* [5. Attention Head Sharing](05-Attention-Head-Sharing.md)
+* [6. Transformer-Based Models](06-Transformer-Based-Models.md)
+* [7. BERT Deep Dive](07-BERT-Deep-Dive.md)
+* [8. BERT Finetuning](08-BERT-Finetuning.md)
+* [9. BERT Extensions](09-BERT-Extensions.md)
