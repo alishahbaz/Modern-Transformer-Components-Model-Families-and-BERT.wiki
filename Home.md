@@ -1,8 +1,3 @@
-# Home.md
-
-# Home
-
-Welcome to the Lecture 2 wiki.
 
 This lecture explains how the original Transformer architecture from 2017 has evolved into the architectures used by many modern language models.
 
