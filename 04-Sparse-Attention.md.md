@@ -1,3 +1,5 @@
+# 4. Sparse Attention
+
 Full self-attention lets every token attend to every other token.
 
 For sequence length $n$, the attention matrix has size:
